@@ -163,7 +163,7 @@ RESEND_API_KEY=re_...
 2. **Crea progetto Vercel**
    - Vai su [vercel.com](https://vercel.com)
    - Login con GitHub
-   - "Add New Project" → seleziona `benedesign`
+   - "Add New Project" → seleziona `benedictadesign`
 
 3. **Configura Environment Variables**
    Nella sezione "Environment Variables" aggiungi:
@@ -176,12 +176,12 @@ RESEND_API_KEY=re_...
 4. **Deploy**
    - Clicca "Deploy"
    - Vercel compilerà il progetto automaticamente
-   - Al termine avrai un URL tipo `https://benedesign.vercel.app`
+   - Al termine avrai un URL tipo `https://benedictadesign.vercel.app`
 
 ### Domini
 
 - **Sviluppo:** `http://localhost:3000`
-- **Produzione:** `https://benedesign.vercel.app` (o tuo dominio custom)
+- **Produzione:** `https://benedictadesign.vercel.app` (o tuo dominio custom)
 
 ## 📦 Script Disponibili
 
@@ -192,14 +192,13 @@ npm run start    # Avvia build produzione
 npm run lint     # Esegui linting
 ```
 
-## 📝 Prossimi Passi (Domani)
+## 📝 Prossimi Passi
 
-1. **Deploy su Vercel** — Verificare funzionamento
-2. **Auth** — Implementare login/registro con Google/Microsoft
-3. **Stripe** — Creare account e integrare pagamenti
-4. **Admin Dashboard** — CRUD prodotti, ordini, clienti, recensioni
-5. **Email** — Configurare Resend per email transazionali
-6. **Storage** — Caricare immagini prodotti su Supabase Storage
+1. **Auth** — Implementare login/registro con Google/Microsoft
+2. **Stripe** — Creare account e integrare pagamenti
+3. **Admin Dashboard** — CRUD prodotti, ordini, clienti, recensioni
+4. **Email** — Configurare Resend per email transazionali
+5. **Storage** — Caricare immagini prodotti su Supabase Storage
 
 ## 🆘 Supporto
 
