@@ -1,0 +1,74 @@
+{
+  "metadata": {
+    "title": "Benedicta Design — Wedding and event decoration",
+    "description": "E-commerce for wedding, event and ceremony decorations. Physical, digital and personalized products."
+  },
+  "nav": {
+    "home": "Home",
+    "shop": "Shop",
+    "cart": "Cart",
+    "account": "My account",
+    "login": "Login",
+    "logout": "Logout"
+  },
+  "home": {
+    "hero_title": "Benedicta Design",
+    "hero_subtitle": "Wedding and event decoration",
+    "cta_shop": "Discover products",
+    "featured_products": "Featured products",
+    "categories": "Categories"
+  },
+  "product": {
+    "add_to_cart": "Add to cart",
+    "out_of_stock": "Out of stock",
+    "customize": "Customize",
+    "digital_consent": "I consent to immediate download and waive the right of withdrawal for this digital product.",
+    "custom_disclaimer": "Personalized products are not subject to the right of withdrawal.",
+    "reviews": "Reviews",
+    "write_review": "Write a review"
+  },
+  "cart": {
+    "title": "Cart",
+    "empty": "Your cart is empty",
+    "total": "Total",
+    "checkout": "Proceed to checkout",
+    "continue_shopping": "Continue shopping",
+    "coupon": "Discount code"
+  },
+  "checkout": {
+    "title": "Checkout",
+    "shipping_address": "Shipping address",
+    "billing_address": "Billing address",
+    "same_as_shipping": "Same as shipping address",
+    "payment": "Payment",
+    "terms_accept": "I accept the Terms and Conditions and Privacy Policy",
+    "place_order": "Place order",
+    "vat_number": "VAT number (optional)"
+  },
+  "auth": {
+    "login_title": "Login",
+    "register_title": "Register",
+    "email": "Email",
+    "password": "Password",
+    "name": "Name",
+    "login_with_google": "Login with Google",
+    "login_with_microsoft": "Login with Microsoft",
+    "or": "or"
+  },
+  "admin": {
+    "dashboard": "Dashboard",
+    "products": "Products",
+    "orders": "Orders",
+    "customers": "Customers",
+    "reviews": "Reviews",
+    "coupons": "Coupons",
+    "shipping": "Shipping"
+  },
+  "legal": {
+    "terms_title": "Terms and Conditions",
+    "privacy_title": "Privacy Policy",
+    "cookies_title": "Cookie Policy",
+    "recesso_title": "Right of Withdrawal",
+    "recesso_custom": "Personalized products are excluded from the right of withdrawal pursuant to art. 59 of Legislative Decree 206/2005."
+  }
+}

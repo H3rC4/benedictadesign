@@ -1,0 +1,74 @@
+{
+  "metadata": {
+    "title": "Benedicta Design — Decorazione per matrimoni ed eventi",
+    "description": "E-commerce di decorazioni per matrimoni, eventi e cerimonie. Prodotti fisici, digitali e personalizzati."
+  },
+  "nav": {
+    "home": "Home",
+    "shop": "Shop",
+    "cart": "Carrello",
+    "account": "Il mio account",
+    "login": "Accedi",
+    "logout": "Esci"
+  },
+  "home": {
+    "hero_title": "Benedicta Design",
+    "hero_subtitle": "Decorazione per matrimoni ed eventi",
+    "cta_shop": "Scopri i prodotti",
+    "featured_products": "Prodotti in evidenza",
+    "categories": "Categorie"
+  },
+  "product": {
+    "add_to_cart": "Aggiungi al carrello",
+    "out_of_stock": "Esaurito",
+    "customize": "Personalizza",
+    "digital_consent": "Acconsento al download immediato e rinuncio al diritto di recesso per questo prodotto digitale.",
+    "custom_disclaimer": "I prodotti personalizzati non sono soggetti al diritto di recesso.",
+    "reviews": "Recensioni",
+    "write_review": "Scrivi una recensione"
+  },
+  "cart": {
+    "title": "Carrello",
+    "empty": "Il tuo carrello è vuoto",
+    "total": "Totale",
+    "checkout": "Procedi al checkout",
+    "continue_shopping": "Continua lo shopping",
+    "coupon": "Codice sconto"
+  },
+  "checkout": {
+    "title": "Checkout",
+    "shipping_address": "Indirizzo di spedizione",
+    "billing_address": "Indirizzo di fatturazione",
+    "same_as_shipping": "Uguale all'indirizzo di spedizione",
+    "payment": "Pagamento",
+    "terms_accept": "Accetto i Termini e Condizioni e la Privacy Policy",
+    "place_order": "Conferma ordine",
+    "vat_number": "Partita IVA (opzionale)"
+  },
+  "auth": {
+    "login_title": "Accedi",
+    "register_title": "Registrati",
+    "email": "Email",
+    "password": "Password",
+    "name": "Nome",
+    "login_with_google": "Accedi con Google",
+    "login_with_microsoft": "Accedi con Microsoft",
+    "or": "oppure"
+  },
+  "admin": {
+    "dashboard": "Dashboard",
+    "products": "Prodotti",
+    "orders": "Ordini",
+    "customers": "Clienti",
+    "reviews": "Recensioni",
+    "coupons": "Coupon",
+    "shipping": "Spedizioni"
+  },
+  "legal": {
+    "terms_title": "Termini e Condizioni",
+    "privacy_title": "Privacy Policy",
+    "cookies_title": "Cookie Policy",
+    "recesso_title": "Diritto di Recesso",
+    "recesso_custom": "I prodotti personalizzati sono esclusi dal diritto di recesso ai sensi dell'art. 59 del D.Lgs. 206/2005."
+  }
+}

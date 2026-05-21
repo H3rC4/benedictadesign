@@ -1,0 +1,44 @@
+@import "tailwindcss";
+
+@theme inline {
+  /* Colores Benedicta Design */
+  --color-salvia: #A8B2A1;
+  --color-rosa: #D8B7B0;
+  --color-crema: #F4EEE6;
+  --color-beige: #DCCFC2;
+  --color-marron: #8B7D75;
+  --color-oliva: #7D8775;
+  --color-gold: #C9A96E;
+  --color-blanco: #FAFAFA;
+  --color-nude: #E6C2B0;
+  --color-greige: #C4B5A5;
+
+  /* Semánticos */
+  --color-background: var(--color-crema);
+  --color-foreground: var(--color-marron);
+  --color-primary: var(--color-rosa);
+  --color-secondary: var(--color-salvia);
+  --color-accent: var(--color-gold);
+  --color-muted: var(--color-beige);
+  --color-border: var(--color-greige);
+
+  /* Tipografía */
+  --font-sans: 'Inter', 'DM Sans', system-ui, sans-serif;
+  --font-serif: 'Cormorant Garamond', 'Playfair Display', Georgia, serif;
+  --font-mono: ui-monospace, monospace;
+
+  /* Espaciado base */
+  --spacing-base: 0.25rem;
+}
+
+/* No dark mode por defecto - marca es cálida y luminosa */
+body {
+  background-color: var(--color-crema);
+  color: var(--color-marron);
+  font-family: var(--font-sans);
+}
+
+/* Utilidades de tipografía serif para headings */
+.font-serif {
+  font-family: var(--font-serif);
+}
