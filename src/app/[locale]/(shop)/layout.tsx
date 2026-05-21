@@ -1,5 +1,6 @@
 import { getTranslations } from "next-intl/server";
 import { Link } from "@/i18n/routing";
+import { CartButton } from "@/components/domain/CartButton";
 
 export default async function ShopLayout({
   children,
@@ -23,9 +24,7 @@ export default async function ShopLayout({
             <Link href="/shop" className="text-marron hover:text-rosa transition-colors">
               {t("shop")}
             </Link>
-            <Link href="/cart" className="text-marron hover:text-rosa transition-colors">
-              {t("cart")}
-            </Link>
+            <CartButton locale={locale} />
             <Link href="/account" className="text-marron hover:text-rosa transition-colors">
               {t("account")}
             </Link>

@@ -1,7 +1,7 @@
 import { getTranslations } from "next-intl/server";
 import { notFound } from "next/navigation";
 import { createAdminClient } from "@/lib/supabase/admin";
-import { Button } from "@/components/ui/Button";
+import { AddToCartButton } from "@/components/domain/AddToCartButton";
 import { Badge } from "@/components/ui/Badge";
 import Image from "next/image";
 
@@ -121,9 +121,16 @@ export default async function ProductPage({ params }: ProductPageProps) {
             )}
 
             <div className="mt-auto pt-6">
-              <Button size="lg" className="w-full md:w-auto">
-                {t("add_to_cart")}
-              </Button>
+              <AddToCartButton
+                product={{
+                  id: product.id,
+                  name: product.name,
+                  slug: product.slug,
+                  price: product.price,
+                  image_url: product.product_images?.[0]?.url,
+                  type: product.type,
+                }}
+              />
             </div>
 
             {product.description && (
